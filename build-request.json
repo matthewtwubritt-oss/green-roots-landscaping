@@ -1,0 +1,37 @@
+{
+  "kind": "build_request",
+  "title": "Remove 'Service Needed' field from contact form",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-24",
+      "text": "In the Contact section (frontend/src/components/Contact.tsx), locate the quote request form and remove the 'Service Needed' field entirely — including its label, select/input element, and any surrounding wrapper element that exists solely to display that field. Do not alter any other form fields.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Remove the \"service needed\" option in the form"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The contact/quote request form in the Contact section does not contain any 'Service Needed' label, dropdown, input, or related wrapper element.",
+        "All other form fields remain intact and functional.",
+        "The form layout renders cleanly without any visual gap or empty space where the removed field was."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any other form fields or the overall form structure beyond removing the 'Service Needed' field."
+  ],
+  "nonGoals": [
+    "Adding new form fields",
+    "Changing form submission logic or backend integration",
+    "Modifying any other section of the site"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
